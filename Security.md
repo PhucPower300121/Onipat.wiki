@@ -11,18 +11,18 @@ Onipat operates entirely within the browser's sandbox. It uses the Chrome Extens
 # 📊 Technical Specs
 - Engine: Vanilla JavaScript (ES6+), HTML5, CSS3.
 - Permissions:
- - activeTab: To read the current page's content.
- - scripting: To execute the scan.
- - downloads: To save images to your local machine.
- - Host Permissions: <all_urls> (Required to fetch images from various domains).
- - Architecture: Decoupled Popup-to-Background communication via chrome.runtime.sendMessage.
+> 1. activeTab: To read the current page's content.
+> 2. scripting: To execute the scan.
+> 3. downloads: To save images to your local machine.
+> 4. Host Permissions: <all_urls> (Required to fetch images from various domains).
+> 5. Architecture: Decoupled Popup-to-Background communication via chrome.runtime.sendMessage.
 
 # ⚠️ Risks of Misuse
 While Onipat is safe, using it incorrectly can lead to unintended results:
 - Mass Downloading: Downloading hundreds of images at once may cause temporary browser lag or trigger "Rate Limiting" on certain websites.
 - Copyright: Onipat is a tool for accessing images. Users are responsible for respecting the copyright and licenses of the images they download.
 
-🐛 Reporting Vulnerabilities
+# 🐛 Reporting Vulnerabilities
 We take security seriously. If you find a "leak" in the Onipat:
 - **Do not** open a public Issue.
 - Email your findings directly to: **nguyentrongphuc30012011@gmail.com**
